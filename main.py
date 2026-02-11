@@ -55,7 +55,7 @@ def takecommand(max_attempts=1):
     return "none"
 
 #WEATHER REPORT
-api_key ="fae6b30e63704d11abb172557243101"
+api_key ="API KEY"
 def get_current_weather(city,country_code):
     base_url = "http://api.weatherapi.com/v1/current.json"
     query_params = {
@@ -91,7 +91,7 @@ def current_weather():
 
 #news
 def news(speak_news):
-    main_url= 'http://newsapi.org/v2/top-headlines?sources=techcrunch&apiKey=12699d63142c416cb7a58e6c33ceee87'
+    main_url= 'http://newsapi.org/v2/top-headlines?sources=techcrunch&apiKey=APIKEY'
     main_page = requests.get(main_url).json()
     #print(main_page)
     articles = main_page["articles"]
@@ -136,7 +136,7 @@ def get_answer_for_query(question: str, database: dict) -> str | None:
 
 #using ai
 def genai_in(user_input):
-    genai.configure(api_key="AIzaSyCw00sDl4OOJC_UexK8FBX3Dgxwv9l6lTk")
+    genai.configure(api_key="APIKEY")
     #model setup
     generation_config = {
     "temperature": 0.9,
